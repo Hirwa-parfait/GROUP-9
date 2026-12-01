@@ -71,13 +71,11 @@ button:hover {
     margin-bottom: 0;
     font-size: 14px;
 }
-
 .signup a,
 .home-link a {
     color: #1769aa;
     text-decoration: none;
 }
-
 .signup a:hover,
 .home-link a:hover {
     text-decoration: underline;
