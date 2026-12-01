@@ -97,3 +97,43 @@ footer {
     text-align: center;
     padding: 20px;
 }
+/* Light mode (default) */
+body {
+    background-color: white;
+    color: #333;
+    transition: 0.3s;
+}
+
+/* Dark mode */
+body.dark {
+    background-color: #121212;
+    color: white;
+}
+
+body.dark header,
+body.dark footer {
+    background-color: #000;
+}
+
+body.dark .card {
+    background-color: #252525;
+    color: white;
+}
+
+body.dark #about,
+body.dark #contact {
+    background-color: #181818;
+    color: white;
+}
+
+body.dark h2,
+body.dark h3 {
+    color: #38bdf8;
+}
+
+#modeBtn {
+    padding: 10px 15px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
