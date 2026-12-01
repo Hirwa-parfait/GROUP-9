@@ -25,6 +25,14 @@
 
    
     <section class="hero">
+        <div class="search-box">
+    <input type="text" id="searchInput"
+           placeholder="Search our services...">
+
+    <button onclick="searchService()">Search</button>
+</div>
+
+<p id="result"></p>
         <h1>Welcome to ABC Software Solutions</h1>
         <p>We create innovative software solutions
            to make businesses better.</p>
@@ -88,6 +96,37 @@ l
         }
 
     };
+    
+
+function searchService() {
+
+    let search = document.getElementById("searchInput").value.toLowerCase();
+
+    let result = document.getElementById("result");
+
+    if (search === "") {
+        result.innerHTML = "Please enter something to search!";
+    }
+
+    else if (search.includes("web")) {
+        result.innerHTML = "We offer Web Development services.";
+    }
+
+    else if (search.includes("software")) {
+        result.innerHTML = "We offer Software Development services.";
+    }
+
+    else if (search.includes("technical") || search.includes("support")) {
+        result.innerHTML = "We offer Technical Support services.";
+    }
+
+    else {
+        result.innerHTML = "Sorry! Service not found.";
+    }
+
+}
+
+
 </script>
 
 </body>
